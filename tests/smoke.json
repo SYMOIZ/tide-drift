@@ -1,0 +1,6 @@
+{
+  "pilot": "window.__pilot=setInterval(()=>{const t=window.__game.info&&window.__game.info.target;if(!t)return;for(const [c,on] of [['ArrowLeft',t[0]<-0.3],['ArrowRight',t[0]>0.3],['ArrowUp',t[1]>0.3],['ArrowDown',t[1]<-0.3]])window.dispatchEvent(new KeyboardEvent(on?'keydown':'keyup',{code:c}))},40)",
+  "wait": 5000,
+  "check": "window.__game.score > 0",
+  "finish": "clearInterval(window.__pilot);['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].forEach(code=>window.dispatchEvent(new KeyboardEvent('keyup',{code})));window.__pilot=setInterval(()=>{const h=window.__game.info.hazard;if(!h)return;for(const [c,on] of [['ArrowLeft',h[0]<-0.3],['ArrowRight',h[0]>0.3],['ArrowUp',h[1]>0.3],['ArrowDown',h[1]<-0.3]])window.dispatchEvent(new KeyboardEvent(on?'keydown':'keyup',{code:c}))},40)"
+}
